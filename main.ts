@@ -2139,8 +2139,8 @@ function main(): void {
     }))
     .sort((a, b) => a.area - b.area || (a.p.id < b.p.id ? -1 : 1));
 
-  // Total deterministic DP-work budget across the whole set (targets ~20-21s in 1-CPU Docker, ~3x headroom)
-  const TOTAL_WORK_BUDGET = 3_000_000_000;
+  // Total deterministic DP-work budget across the whole set (targets ~14s in 1-CPU Docker, ~4.2x headroom)
+  const TOTAL_WORK_BUDGET = 2_000_000_000;
   let remainingWork = TOTAL_WORK_BUDGET;
 
   // Phase 0A: Solve small & medium puzzles first (area <= 2500) completely and free immediately.
